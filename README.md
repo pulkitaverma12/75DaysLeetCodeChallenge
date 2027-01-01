@@ -545,6 +545,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/pulkitaverma12/75DaysLeetCodeChallenge/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/pulkitaverma12/75DaysLeetCodeChallenge/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/pulkitaverma12/75DaysLeetCodeChallenge/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/pulkitaverma12/75DaysLeetCodeChallenge/tree/master/0672-bulb-switcher-ii) |
 | [0788-rotated-digits](https://github.com/pulkitaverma12/75DaysLeetCodeChallenge/tree/master/0788-rotated-digits) |
 | [0836-rectangle-overlap](https://github.com/pulkitaverma12/75DaysLeetCodeChallenge/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/pulkitaverma12/75DaysLeetCodeChallenge/tree/master/0877-stone-game) |
@@ -1202,6 +1203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0417-pacific-atlantic-water-flow](https://github.com/pulkitaverma12/75DaysLeetCodeChallenge/tree/master/0417-pacific-atlantic-water-flow) |
 | [0543-diameter-of-binary-tree](https://github.com/pulkitaverma12/75DaysLeetCodeChallenge/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/pulkitaverma12/75DaysLeetCodeChallenge/tree/master/0572-subtree-of-another-tree) |
+| [0672-bulb-switcher-ii](https://github.com/pulkitaverma12/75DaysLeetCodeChallenge/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/pulkitaverma12/75DaysLeetCodeChallenge/tree/master/0733-flood-fill) |
 | [1202-smallest-string-with-swaps](https://github.com/pulkitaverma12/75DaysLeetCodeChallenge/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/pulkitaverma12/75DaysLeetCodeChallenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -1236,6 +1238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/pulkitaverma12/75DaysLeetCodeChallenge/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/pulkitaverma12/75DaysLeetCodeChallenge/tree/master/0322-coin-change) |
 | [0417-pacific-atlantic-water-flow](https://github.com/pulkitaverma12/75DaysLeetCodeChallenge/tree/master/0417-pacific-atlantic-water-flow) |
+| [0672-bulb-switcher-ii](https://github.com/pulkitaverma12/75DaysLeetCodeChallenge/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/pulkitaverma12/75DaysLeetCodeChallenge/tree/master/0733-flood-fill) |
 | [1096-brace-expansion-ii](https://github.com/pulkitaverma12/75DaysLeetCodeChallenge/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/pulkitaverma12/75DaysLeetCodeChallenge/tree/master/1202-smallest-string-with-swaps) |
@@ -1319,6 +1322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/pulkitaverma12/75DaysLeetCodeChallenge/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/pulkitaverma12/75DaysLeetCodeChallenge/tree/master/0338-counting-bits) |
 | [0371-sum-of-two-integers](https://github.com/pulkitaverma12/75DaysLeetCodeChallenge/tree/master/0371-sum-of-two-integers) |
+| [0672-bulb-switcher-ii](https://github.com/pulkitaverma12/75DaysLeetCodeChallenge/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/pulkitaverma12/75DaysLeetCodeChallenge/tree/master/1386-cinema-seat-allocation) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/pulkitaverma12/75DaysLeetCodeChallenge/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/pulkitaverma12/75DaysLeetCodeChallenge/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
